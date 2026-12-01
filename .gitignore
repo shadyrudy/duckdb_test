@@ -1,0 +1,32 @@
+.vscode/
+
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and analysis outputs
+data/
+*.csv
+*.parquet
+*.json
+*.xlsx
+*.pdf
+
+# Environment and local configuration
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
