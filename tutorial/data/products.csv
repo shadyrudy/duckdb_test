@@ -1,0 +1,7 @@
+product_id,product_name,category,list_price,unit_cost
+1,Notebook,Office,5.00,2.00
+2,Pencil pack,Office,3.00,1.00
+3,Monitor,Technology,240.00,150.00
+4,Keyboard,Technology,60.00,25.00
+5,Desk,Furniture,350.00,200.00
+6,Chair,Furniture,180.00,90.00

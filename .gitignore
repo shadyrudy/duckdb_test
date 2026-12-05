@@ -23,6 +23,15 @@ data/
 *.xlsx
 *.pdf
 
+# Keep the small, reproducible DuckDB tutorial fixtures in source control.
+!tutorial/data/
+!tutorial/data/*.csv
+!tutorial/data/*.parquet
+!tutorial/expected/
+!tutorial/expected/*.csv
+tutorial/output/*
+!tutorial/output/.gitkeep
+
 # Environment and local configuration
 .env
 .env.*

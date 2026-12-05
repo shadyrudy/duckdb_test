@@ -1,0 +1,4 @@
+order_id,status,updated_at,batch_sequence
+1,Cancelled,2025-07-01 09:00:00,1
+1,Completed,2025-07-01 10:00:00,2
+2,Cancelled,2025-07-01 11:00:00,3

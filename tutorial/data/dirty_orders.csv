@@ -1,0 +1,8 @@
+source_row,order_id,customer_id,order_date,status
+1,9001,1,2025-07-01,Completed
+2,9001,1,2025-07-01,Completed
+3,9002,999,2025-07-02,Completed
+4,9003,2,not-a-date,Completed
+5,9004,,2025-07-03,Completed
+6,bad-id,3,2025-07-04,Completed
+7,9005,4,2025-07-05,Shipped
